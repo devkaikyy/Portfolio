@@ -1,6 +1,7 @@
 import img1 from '../assets/images/Captura de tela 2026-06-01 202356.png'
 import img2 from '../assets/images/Captura de tela 2026-06-01 202541.png'
 import img3 from '../assets/images/Captura de tela 2026-06-01 203119.png'
+import img4 from '../assets/images/Captura de tela 2026-07-06 090947.png'
 import { FiExternalLink } from "react-icons/fi";
 import useScroll from '../components/Scroll'
 import './Projeto.css'
@@ -27,7 +28,14 @@ function Projetos() {
             description: "Aplicação completa de gerenciamento de tarefas desenvolvida com React e Bootstrap no front-end e Node.js com Express no back-end. Utiliza MongoDB com Mongoose para armazenamento de dados, CRUD de tarefas e organização eficiente. O sistema foi hospedado no Vercel (front-end) e Render (back-end), garantindo acesso online e desempenho estável.",
             img: img3,
             link: "https://crud-tarefas-wd8u.vercel.app/"
-        }
+        },
+         {
+            title: "mini e-commerce",
+            description: "Mini e-commerce Full Stack desenvolvido com React, Vite, HTML, CSS, JavaScript e Bootstrap no frontend. O backend foi criado com Node.js, Express e MongoDB Atlas, utilizando Mongoose para o gerenciamento do banco de dados. A aplicação conta com uma API REST para comunicação entre o frontend e o backend, além de funcionalidades de cadastro de usuários, login, autenticação com JWT, criptografia de senhas com bcrypt e cadastro de produtos, garantindo uma estrutura completa para gerenciamento e acesso seguro aos dados.",
+            img: img4,
+            link: "https://miniecommerce-mu.vercel.app/"
+        },
+        
     ];
 
     return (

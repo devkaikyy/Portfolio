@@ -1,4 +1,4 @@
-import img1 from '../assets/images/Captura de tela 2026-06-01 202356.png'
+import img1 from '../assets/images/Captura de tela 2026-08-03 134410.png'
 import img2 from '../assets/images/Captura de tela 2026-06-01 202541.png'
 import img3 from '../assets/images/Captura de tela 2026-06-01 203119.png'
 import img4 from '../assets/images/Captura de tela 2026-07-06 090947.png'
@@ -12,10 +12,10 @@ function Projetos() {
 
     const projects = [
         {
-            title: "Site de comida",
-            description: "Site simples de comida desenvolvido com HTML, CSS e JavaScript, focado em responsividade e experiência do usuário. O projeto apresenta um layout intuitivo e adaptável a diferentes telas, permitindo navegação fácil entre as seções e visualização de conteúdos de forma clara.",
+            title: "Sistema de Oficina",
+            description: "Desenvolvi um sistema de gerenciamento para oficina utilizando JavaScript, Node.js e Express no back-end, combanco de dados MySQL utilizando SQL puro e relacionamentos entre tabelas. O projeto conta com hospedagemdo banco de dados utilizando FreeSQLDatabase e integração das informações para gerenciamento dos dadosda aplicação. No front-end, utilizei HTML, JavaScript, React e Tailwind CSS para criação de uma interfacemoderna e responsiva. Também desenvolvi um dashboard com indicadores de desempenho, exibindoinformações como total de clientes, veículos cadastrados, ordens de serviço concluídas e faturamento da oficina",
             img: img1,
-            link: "https://devkaikyy.github.io/siteCMD/"
+            link: "https://projeto-oficina-ivory.vercel.app/"
         },
         {
             title: "cadastro-validação",

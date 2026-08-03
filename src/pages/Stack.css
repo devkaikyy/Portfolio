@@ -90,6 +90,10 @@
     transform: translateY(-8px);
 }
 
+.skill-box img[alt="Express"] {
+    filter: invert(1);
+}
+
 @media (max-width: 992px) {
     .stack-section {
         min-height: auto;

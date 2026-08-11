@@ -29,7 +29,7 @@ function Inicio() {
                     </p>
 
                     <a
-                        href="/kaiky-curriculo-10.pdf"
+                        href="/kaikyy-curriculo10.pdf"
                         className="btn btn-danger btn-lg mt-3 fw-bold"
                         download
                     >

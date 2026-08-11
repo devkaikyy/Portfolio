@@ -13,7 +13,7 @@ function Projetos() {
     const projects = [
         {
             title: "Sistema de Oficina",
-            description: "Desenvolvi um sistema de gerenciamento para oficina utilizando JavaScript, Node.js e Express no back-end, combanco de dados MySQL utilizando SQL puro e relacionamentos entre tabelas. O projeto conta com hospedagemdo banco de dados utilizando FreeSQLDatabase e integração das informações para gerenciamento dos dadosda aplicação. No front-end, utilizei HTML, JavaScript, React e Tailwind CSS para criação de uma interfacemoderna e responsiva. Também desenvolvi um dashboard com indicadores de desempenho, exibindoinformações como total de clientes, veículos cadastrados, ordens de serviço concluídas e faturamento da oficina",
+            description: "Desenvolvi um sistema de gerenciamento para oficina utilizando JavaScript, Node.js e Express no back-end, com banco de dados MySQL utilizando SQL puro e relacionamentos entre tabelas. O projeto conta com hospedagem do banco de dados utilizando aiven e integração das informações para gerenciamento dos dados da aplicação. No front-end, utilizei HTML, JavaScript, React e Tailwind CSS para criação de uma interface moderna e responsiva. Também desenvolvi um dashboard com indicadores de desempenho, exibindo informações como total de clientes, veículos cadastrados, ordens de serviço concluídas e faturamento da oficina",
             img: img1,
             link: "https://projeto-oficina-ivory.vercel.app/"
         },

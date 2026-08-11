@@ -15,7 +15,7 @@
 endobj
 4 0 obj
 <<
-/Length 7904
+/Length 6798
 >>
 stream
 0.5670000000000001 w
@@ -78,256 +78,242 @@ BT
 11.6149999999999984 TL
 0.094 0.094 0.106 rg
 51.0236220472441033 641.1970866141731449 Td
-(Desenvolvedor Full Stack em formação, em busca de uma oportunidade de estágio na área de) Tj
+(Desenvolvedor Full Stack em formação, buscando uma oportunidade de estágio na área de desenvolvimento) Tj
 ET
 BT
 /F1 10.1 Tf
 11.6149999999999984 TL
 0.094 0.094 0.106 rg
 51.0236220472441033 626.882125984251843 Td
-(desenvolvimento de software. Possuo conhecimentos em desenvolvimento front-end com HTML, CSS,) Tj
+(de software. Possuo conhecimentos em front-end com HTML, CSS, JavaScript, React, Bootstrap e Tailwind) Tj
 ET
 BT
 /F1 10.1 Tf
 11.6149999999999984 TL
 0.094 0.094 0.106 rg
 51.0236220472441033 612.5671653543306547 Td
-(JavaScript, React, Bootstrap e Tailwind CSS, criando interfaces modernas, responsivas e com boa experiência) Tj
+(CSS, além de experiência no back-end com Node.js, Express, APIs REST, MongoDB, Mongoose, SQL e) Tj
 ET
 BT
 /F1 10.1 Tf
 11.6149999999999984 TL
 0.094 0.094 0.106 rg
 51.0236220472441033 598.2522047244094665 Td
-(de usuário. No back-end, trabalho com Node.js, Express, desenvolvimento e integração de APIs REST, além) Tj
+(MySQL. Utilizo Figma para prototipação e busco aplicar boas práticas de programação no desenvolvimento de) Tj
 ET
 BT
 /F1 10.1 Tf
 11.6149999999999984 TL
 0.094 0.094 0.106 rg
 51.0236220472441033 583.9372440944881646 Td
-(do gerenciamento de bancos de dados MongoDB com Mongoose e bancos relacionais utilizando SQL e) Tj
-ET
-BT
-/F1 10.1 Tf
-11.6149999999999984 TL
-0.094 0.094 0.106 rg
-51.0236220472441033 569.6222834645668627 Td
-(MySQL. Também utilizo Figma para prototipação e criação de interfaces, buscando aplicar boas práticas de) Tj
-ET
-BT
-/F1 10.1 Tf
-11.6149999999999984 TL
-0.094 0.094 0.106 rg
-51.0236220472441033 555.3073228346456744 Td
-(programação e aprimorar constantemente minhas habilidades no desenvolvimento de soluções eficientes.) Tj
+(soluções eficientes.) Tj
 ET
 BT
 /F2 9.8 Tf
 11.2699999999999996 TL
 0.145 g
-51.0236220472441033 529.0868503937008427 Td
+51.0236220472441033 557.7167716535432191 Td
 (PROJETOS) Tj
 ET
 0.15 G
-51.0236220472441033 516.0474803149605805 m
-544.2519685039370643 516.0474803149605805 l
+51.0236220472441033 544.6774015748030706 m
+544.2519685039370643 544.6774015748030706 l
 S
 BT
 /F2 10.6 Tf
 12.1899999999999995 TL
 0.094 0.094 0.106 rg
-51.0236220472441033 496.2049606299212314 Td
+51.0236220472441033 524.8348818897636647 Td
 (Gerenciador de Tarefas \(CRUD Full Stack\)) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 482.0317322834645211 Td
-(Desenvolvi uma aplicação completa para gerenciamento de tarefas utilizando React no front-end e Node.js,) Tj
+51.0236220472441033 510.661653543307068 Td
+(Tecnologias: React • Node.js • Express • MongoDB • Mongoose • Vercel • Render) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 468.5671653543307116 Td
-(Express, MongoDB e Mongoose no back-end. Implementação de API REST, operações de CRUD, integração) Tj
+51.0236220472441033 483.7325196850393354 Td
+(• Aplicação Full Stack para gerenciamento de tarefas.) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 455.1025984251968453 Td
-(entre front-end e back-end e deploy utilizando Vercel e Render.) Tj
+51.0236220472441033 470.2679527559054691 Td
+(• API REST com operações CRUD e integração front-end/back-end.) Tj
+ET
+BT
+/F1 9.85 Tf
+11.3274999999999988 TL
+0.094 0.098 0.106 rg
+51.0236220472441033 456.8033858267716028 Td
+(• Deploy realizado utilizando Vercel e Render.) Tj
 ET
 BT
 /F2 10.6 Tf
 12.1899999999999995 TL
 0.094 0.094 0.106 rg
-51.0236220472441033 438.2364566929134071 Td
+51.0236220472441033 439.9372440944881646 Td
 (Sistema de Cadastro com Validação) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 424.0632283464566967 Td
-(Criação de um sistema de cadastro utilizando HTML, CSS e JavaScript, com validação de formulários,) Tj
+51.0236220472441033 425.7640157480315111 Td
+(Tecnologias: HTML • CSS • JavaScript) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 410.5986614173228304 Td
-(manipulação da DOM, tratamento de eventos e foco na experiência do usuário.) Tj
+51.0236220472441033 398.8348818897637784 Td
+(• Sistema de cadastro com validação de formulários.) Tj
+ET
+BT
+/F1 9.85 Tf
+11.3274999999999988 TL
+0.094 0.098 0.106 rg
+51.0236220472441033 385.3703149606299121 Td
+(• Manipulação da DOM e tratamento de eventos.) Tj
+ET
+BT
+/F1 9.85 Tf
+11.3274999999999988 TL
+0.094 0.098 0.106 rg
+51.0236220472441033 371.9057480314960458 Td
+(• Interface focada na experiência do usuário.) Tj
 ET
 BT
 /F2 10.6 Tf
 12.1899999999999995 TL
 0.094 0.094 0.106 rg
-51.0236220472441033 393.7325196850393922 Td
+51.0236220472441033 355.0396062992126076 Td
 (Mini e-commerce) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 379.5592913385827387 Td
-(Mini e-commerce Full Stack desenvolvido com React, Vite, HTML, CSS, JavaScript e Bootstrap no frontend. O) Tj
+51.0236220472441033 340.8663779527558972 Td
+(Tecnologias: React • Vite • JavaScript • Bootstrap • Node.js • Express • MongoDB • Mongoose • JWT • bcrypt) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 366.0947244094488724 Td
-(backend foi criado com Node.js, Express e MongoDB Atlas, utilizando Mongoose para o gerenciamento do banco) Tj
+51.0236220472441033 313.9372440944881646 Td
+(• Sistema de e-commerce com cadastro de usuários e produtos.) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 352.6301574803150061 Td
-(de dados. A aplicação conta com uma API REST para comunicação entre o frontend e o backend, além de) Tj
+51.0236220472441033 300.4726771653542983 Td
+(• API REST para comunicação entre front-end e back-end.) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 339.1655905511811397 Td
-(funcionalidades de cadastro de usuários, login, autenticação com JWT, criptografia de senhas com bcrypt e) Tj
-ET
-BT
-/F1 9.85 Tf
-11.3274999999999988 TL
-0.094 0.098 0.106 rg
-51.0236220472441033 325.7010236220472734 Td
-(cadastro de produtos, garantindo uma estrutura completa para gerenciamento e acesso seguro aos dados.) Tj
+51.0236220472441033 287.0081102362204319 Td
+(• Autenticação com JWT e proteção de senhas com bcrypt.) Tj
 ET
 BT
 /F2 10.6 Tf
 12.1899999999999995 TL
 0.094 0.094 0.106 rg
-51.0236220472441033 308.8348818897638921 Td
+51.0236220472441033 270.1419685039370506 Td
 (Sistema de Oficina \( Full stack \)) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 294.6616535433071249 Td
-(Desenvolvi um sistema de gerenciamento para oficina utilizando JavaScript, Node.js e Express no back-end, com) Tj
+51.0236220472441033 255.9687401574803971 Td
+(Tecnologias: React • Tailwind CSS • JavaScript • Node.js • Express • MySQL • SQL) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 281.1970866141732586 Td
-(banco de dados MySQL utilizando SQL puro e relacionamentos entre tabelas. O projeto conta com hospedagem) Tj
+51.0236220472441033 229.0396062992126645 Td
+(• Sistema para gerenciamento de clientes, veículos e ordens de serviço.) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 267.7325196850393922 Td
-(do banco de dados utilizando FreeSQLDatabase e integração das informações para gerenciamento dos dados) Tj
+51.0236220472441033 215.5750393700787981 Td
+(• API com Node.js e Express integrada ao banco MySQL.) Tj
 ET
 BT
 /F1 9.85 Tf
 11.3274999999999988 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 254.2679527559055259 Td
-(da aplicação. No front-end, utilizei HTML, JavaScript, React e Tailwind CSS para criação de uma interface) Tj
-ET
-BT
-/F1 9.85 Tf
-11.3274999999999988 TL
-0.094 0.098 0.106 rg
-51.0236220472441033 240.8033858267716596 Td
-(moderna e responsiva. Também desenvolvi um dashboard com indicadores de desempenho, exibindo) Tj
-ET
-BT
-/F1 9.85 Tf
-11.3274999999999988 TL
-0.094 0.098 0.106 rg
-51.0236220472441033 227.3388188976377933 Td
-(informações como total de clientes, veículos cadastrados, ordens de serviço concluídas e faturamento da oficina.) Tj
+51.0236220472441033 202.1104724409449318 Td
+(• Dashboard com indicadores de clientes, veículos, serviços e faturamento.) Tj
 ET
 BT
 /F2 9.8 Tf
 11.2699999999999996 TL
 0.145 g
-51.0236220472441033 185.1025984251970158 Td
+51.0236220472441033 173.338818897637907 Td
 (FORMAÇÃO) Tj
 ET
 0.15 G
-51.0236220472441033 172.0632283464568104 m
-544.2519685039370643 172.0632283464568104 l
+51.0236220472441033 160.29944881889773 m
+544.2519685039370643 160.29944881889773 l
 S
 BT
 /F2 10.25 Tf
 11.7874999999999996 TL
 0.094 0.094 0.106 rg
-51.0236220472441033 152.2207086614174614 Td
+51.0236220472441033 140.4569291338583525 Td
 (Microlins) Tj
 ET
 BT
 /F1 9.25 Tf
 10.6374999999999993 TL
 0.094 0.098 0.106 rg
-339.2719685039369892 152.2207086614174614 Td
+339.2719685039369892 140.4569291338583525 Td
 (Desenvolvimento de Software • 02/2026 - 10/2027) Tj
 ET
 BT
 /F2 9.8 Tf
 11.2699999999999996 TL
 0.145 g
-51.0236220472441033 126.1419685039371643 Td
+51.0236220472441033 114.3781889763780555 Td
 (HABILIDADES) Tj
 ET
 0.15 G
-51.0236220472441033 113.1025984251970016 m
-544.2519685039370643 113.1025984251970016 l
+51.0236220472441033 101.3388188976378501 m
+544.2519685039370643 101.3388188976378501 l
 S
 BT
 /F2 9.9 Tf
 11.3849999999999998 TL
 0.094 0.094 0.106 rg
-51.0236220472441033 93.2600787401576099 Td
+51.0236220472441033 81.4962992125985011 Td
 (Técnicas) Tj
 ET
 BT
 /F1 9.8 Tf
 11.2699999999999996 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 79.6537795275592089 Td
+51.0236220472441033 67.8899999999999864 Td
 (HTML • CSS • JavaScript • Bootstrap • React • Node.js • Express • MongoDB • Mongoose • SQL • MySQL • APIs) Tj
 ET
 BT
 /F1 9.8 Tf
 11.2699999999999996 TL
 0.094 0.098 0.106 rg
-51.0236220472441033 66.0474803149606942 Td
+51.0236220472441033 54.2837007874015853 Td
 (REST • JSON • Figma • Git • Github) Tj
 ET
 endstream
@@ -502,7 +488,7 @@ endobj
 19 0 obj
 <<
 /Producer (jsPDF 4.2.1)
-/CreationDate (D:20260803140609-03'00')
+/CreationDate (D:20260806152008-03'00')
 >>
 endobj
 20 0 obj
@@ -516,33 +502,33 @@ endobj
 xref
 0 21
 0000000000 65535 f 
-0000008698 00000 n 
-0000010515 00000 n 
+0000007592 00000 n 
+0000009409 00000 n 
 0000000015 00000 n 
 0000000742 00000 n 
-0000008755 00000 n 
-0000008880 00000 n 
-0000009010 00000 n 
-0000009143 00000 n 
-0000009280 00000 n 
-0000009403 00000 n 
-0000009532 00000 n 
-0000009664 00000 n 
-0000009800 00000 n 
-0000009928 00000 n 
-0000010055 00000 n 
-0000010184 00000 n 
-0000010317 00000 n 
-0000010419 00000 n 
-0000010763 00000 n 
-0000010849 00000 n 
+0000007649 00000 n 
+0000007774 00000 n 
+0000007904 00000 n 
+0000008037 00000 n 
+0000008174 00000 n 
+0000008297 00000 n 
+0000008426 00000 n 
+0000008558 00000 n 
+0000008694 00000 n 
+0000008822 00000 n 
+0000008949 00000 n 
+0000009078 00000 n 
+0000009211 00000 n 
+0000009313 00000 n 
+0000009657 00000 n 
+0000009743 00000 n 
 trailer
 <<
 /Size 21
 /Root 20 0 R
 /Info 19 0 R
-/ID [ <8002F909225A92D5F68BBC8D60E57DC7> <8002F909225A92D5F68BBC8D60E57DC7> ]
+/ID [ <09308740D41B916C38041AE5602D5E9C> <09308740D41B916C38041AE5602D5E9C> ]
 >>
 startxref
-10953
+9847
 %%EOF
